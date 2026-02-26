@@ -1,0 +1,63 @@
+/* Estilização geral */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: #f4f4f4;
+}
+
+/* ID */
+#topo {
+    background-color: #4a90e2;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* Classe */
+.subtitulo {
+    font-style: italic;
+    font-size: 18px;
+}
+
+/* Menu */
+.menu {
+    background-color: #333;
+    padding: 10px;
+}
+
+.menu ul {
+    list-style: none;
+    padding: 0;
+}
+
+.menu li {
+    display: inline;
+    margin-right: 15px;
+}
+
+.menu a {
+    color: white;
+    text-decoration: none;
+}
+
+/* Box Model aplicado */
+.conteudo {
+    background-color: white;
+    margin: 20px;        /* espaço externo */
+    padding: 20px;       /* espaço interno */
+    border: 2px solid #ccc;  /* borda */
+    border-radius: 8px;
+}
+
+/* Classe extra para destacar */
+.destaque {
+    background-color: #e3f2fd;
+}
+
+/* Rodapé */
+#rodape {
+    background-color: #222;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
